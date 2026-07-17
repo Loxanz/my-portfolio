@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of John Michael S. Pelayo, a full-stack developer building thoughtful web experiences."
+    />
+    <meta name="theme-color" content="#080b0a" />
+    <title>John Michael S. Pelayo | Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#home" aria-label="John Michael home">
+        <span class="logo-mark">&lt;JM/&gt;</span>
+        <span class="logo-name">John Michael</span>
+      </a>
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="mailto:crmchs.pelayo.johnmichael@gmail.com">
+        Let's talk <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main>
+      <section id="home" class="hero section">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-copy reveal">
+          <div class="availability">
+            <span class="pulse-dot"></span>
+            Full-Stack Developer · Available for projects
+          </div>
+          <p class="eyebrow">Hi, I'm John Michael</p>
+          <h1>
+            I turn ideas into
+            <span class="gradient-text">digital experiences.</span>
+          </h1>
+          <p class="hero-description">
+            I build practical, responsive, and user-friendly web systems with clean
+            interfaces and reliable code.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">
+              View my work <span aria-hidden="true">↘</span>
+            </a>
+            <a class="button button-ghost" href="#contact">Contact me</a>
+          </div>
+          <div class="hero-status">
+            <span><i class="status-icon">&lt;/&gt;</i> open to work</span>
+            <span><i class="status-icon">✦</i> building projects</span>
+          </div>
+        </div>
+
+        <div class="terminal-wrap reveal delay-1" aria-label="Profile of John Michael S. Pelayo">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="profile-orbit" aria-hidden="true">
+            <span></span>
+          </div>
+          <div class="profile-frame">
+            <div class="profile-corner corner-top"></div>
+            <img
+              src="img/pelayo.png"
+              alt="Portrait of John Michael S. Pelayo"
+              width="1024"
+              height="1024"
+            />
+            <div class="profile-corner corner-bottom"></div>
+          </div>
+          <div class="terminal">
+            <div class="terminal-bar">
+              <div class="terminal-dots"><span></span><span></span><span></span></div>
+              <span>john@portfolio ~ $ whoami</span>
+              <span></span>
+            </div>
+            <div class="terminal-body">
+              <div class="terminal-output">
+                <p><span>name:</span> "John Michael S. Pelayo"</p>
+                <p><span>role:</span> "Full-Stack Developer"</p>
+              </div>
+              <p class="terminal-line">
+                <span class="prompt">❯</span> <span id="typed-command"></span><span class="cursor"></span>
+              </p>
+            </div>
+          </div>
+          <div class="floating-code code-one">{ }</div>
+          <div class="floating-code code-two">&lt;/&gt;</div>
+        </div>
+
+        <a href="#about" class="scroll-cue" aria-label="Scroll to about section">
+          <span>Scroll to explore</span>
+          <i>↓</i>
+        </a>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="section-heading reveal">
+          <span class="section-number">01.</span>
+          <p class="eyebrow">About me</p>
+          <h2>Building with purpose,<br /><span>learning by doing.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              I'm John Michael S. Pelayo, a developer dedicated to building modern
+              websites, web-based games, and interactive applications. I combine technical expertise
+              with a user-focused approach to create solutions that are both visually
+              engaging and highly functional. I continuously seek opportunities to
+              learn new technologies and deliver impactful digital solutions.
+            </p>
+            <a href="#projects" class="text-link">See what I've built <span>→</span></a>
+          </div>
+          <div class="service-grid reveal delay-1">
+            <article class="service-card service-web">
+              <div class="card-icon">⌘</div>
+              <span>01</span>
+              <h3>Web Development</h3>
+              <p>Responsive interfaces and complete web experiences built for real users.</p>
+            </article>
+            <article class="service-card service-app">
+              <div class="card-icon">◎</div>
+              <span>02</span>
+              <h3>App Development</h3>
+              <p>Cross-platform mobile apps with clean interfaces and reliable performance.</p>
+            </article>
+            <article class="service-card service-game">
+              <div class="card-icon">◇</div>
+              <span>03</span>
+              <h3>Game Development</h3>
+              <p>Browser games and interactive experiences built with logic, design, and playability in mind.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills">
+        <div class="section-heading compact reveal">
+          <span class="section-number">02.</span>
+          <p class="eyebrow">Skills</p>
+          <h2>Technologies I use to <span>bring ideas to life.</span></h2>
+        </div>
+        <div class="skills-layout reveal">
+          <div class="skill-group">
+            <div class="skill-title"><span>01</span><h3>Frontend</h3></div>
+            <div class="skill-list">
+              <span>HTML</span><span>CSS</span><span>TypeScript</span><span>React</span><span>Flutter</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-title"><span>02</span><h3>Backend</h3></div>
+            <div class="skill-list">
+              <span>JavaScript</span><span>Node.js</span><span>PHP</span>
+              <span>Dart</span><span>Supabase</span><span>Firebase</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-title"><span>03</span><h3>Tools</h3></div>
+            <div class="skill-list">
+              <span>Git</span><span>GitHub</span><span>VS Code</span>
+              <span>Figma</span><span>Expo</span><span>Adobe Photoshop</span>
+              <span>Adobe Illustrator</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="skill-title"><span>04</span><h3>AI</h3></div>
+            <div class="skill-list">
+              <span>Cursor</span><span>Codex</span><span>OpenAI</span>
+              <span>ClaudeAI</span>
+            </div>
+          </div>
+        </div>
+        <div class="marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <div class="marquee-group">
+              <span>HTML</span><i>✦</i><span>CSS</span><i>✦</i>
+              <span>TypeScript</span><i>✦</i><span>React</span><i>✦</i>
+              <span>Flutter</span><i>✦</i><span>JavaScript</span><i>✦</i>
+              <span>Node.js</span><i>✦</i><span>PHP</span><i>✦</i>
+              <span>Dart</span><i>✦</i><span>Supabase</span><i>✦</i>
+              <span>Firebase</span><i>✦</i><span>Git</span><i>✦</i>
+              <span>GitHub</span><i>✦</i><span>VS Code</span><i>✦</i>
+              <span>Figma</span><i>✦</i><span>Expo</span><i>✦</i>
+              <span>Adobe Photoshop</span><i>✦</i><span>Adobe Illustrator</span><i>✦</i>
+              <span>Cursor</span><i>✦</i><span>Codex</span><i>✦</i>
+              <span>OpenAI</span><i>✦</i><span>Claude AI</span><i>✦</i>
+            </div>
+            <div class="marquee-group">
+              <span>HTML</span><i>✦</i><span>CSS</span><i>✦</i>
+              <span>TypeScript</span><i>✦</i><span>React</span><i>✦</i>
+              <span>Flutter</span><i>✦</i><span>JavaScript</span><i>✦</i>
+              <span>Node.js</span><i>✦</i><span>PHP</span><i>✦</i>
+              <span>Dart</span><i>✦</i><span>Supabase</span><i>✦</i>
+              <span>Firebase</span><i>✦</i><span>Git</span><i>✦</i>
+              <span>GitHub</span><i>✦</i><span>VS Code</span><i>✦</i>
+              <span>Figma</span><i>✦</i><span>Expo</span><i>✦</i>
+              <span>Adobe Photoshop</span><i>✦</i><span>Adobe Illustrator</span><i>✦</i>
+              <span>Cursor</span><i>✦</i><span>Codex</span><i>✦</i>
+              <span>OpenAI</span><i>✦</i><span>Claude AI</span><i>✦</i>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects">
+        <div class="projects-heading reveal">
+          <div class="section-heading compact">
+            <span class="section-number">03.</span>
+            <p class="eyebrow">My Projects</p>
+            <h2>Projects I've <span>built.</span></h2>
+          </div>
+          <a href="https://github.com/Loxanz?tab=repositories" target="_blank" rel="noreferrer" class="text-link">
+            View all on GitHub <span>↗</span>
+          </a>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-visual chess-visual">
+              <div class="chess-board" aria-hidden="true">
+                <div class="piece">♞</div>
+                <span class="move-line"></span>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Chess Game</h3>
+              <p>A browser-based chess experience built with TypeScript, focused on clear interactions and classic strategy.</p>
+              <div class="project-tech">
+                <span>TypeScript</span><span>Web</span><span>Game</span>
+              </div>
+              <a
+                class="project-action"
+                href="https://chess-game-six-phi.vercel.app"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View Project <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual tetris-visual">
+              <div class="tetris-blocks" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Tetris Game</h3>
+              <p>A fast, responsive take on the timeless block-stacking puzzle.</p>
+              <div class="project-tech">
+                <span>JavaScript</span><span>CSS</span><span>Web</span>
+              </div>
+              <a
+                class="project-action"
+                href="https://tetris-game-kappa-ecru.vercel.app"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View Project <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal delay-1">
+            <div class="project-visual uno-visual">
+              <div class="uno-cards" aria-hidden="true"><span>U</span><span>N</span><span>O</span></div>
+            </div>
+            <div class="project-info">
+              <h3>UNO Game</h3>
+              <p>A colorful browser card game with familiar rules and playful interactions.</p>
+              <div class="project-tech">
+                <span>JavaScript</span><span>CSS</span><span>GitHub Pages</span>
+              </div>
+              <a
+                class="project-action"
+                href="https://loxanz.github.io/uno-game/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View Project <span>↗</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-visual sched-visual">
+              <div class="schedule-ui" aria-hidden="true">
+                <div><b></b><span></span><span></span></div>
+                <div><b></b><span></span><span></span></div>
+                <div><b></b><span></span><span></span></div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>SchedWise</h3>
+              <p>A scheduling-focused capstone project designed to make planning clearer and more efficient.</p>
+              <div class="project-tech">
+                <span>JavaScript</span><span>Full Stack</span>
+              </div>
+              <div class="project-status">
+                <span class="status-dot"></span>
+                Under Development
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="contact-orb" aria-hidden="true"></div>
+        <div class="contact-inner reveal">
+          <span class="section-number">04.</span>
+          <p class="eyebrow">Let's work together</p>
+          <h2>Have an idea?<br /><span>Let's build it.</span></h2>
+          <p class="contact-copy">
+            I'm open to new projects, collaborations, and opportunities.
+            Send me a message and let's create something meaningful.
+          </p>
+          <a class="contact-email" href="mailto:crmchs.pelayo.johnmichael@gmail.com">
+            <span>crmchs.pelayo.johnmichael@gmail.com</span>
+            <i>↗</i>
+          </a>
+          <div class="social-links">
+            <a href="https://github.com/Loxanz" target="_blank" rel="noreferrer">
+              <span>GitHub</span><i>↗</i>
+            </a>
+            <a href="mailto:crmchs.pelayo.johnmichael@gmail.com">
+              <span>Email</span><i>↗</i>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="logo" href="#home"><span class="logo-mark">&lt;JM/&gt;</span></a>
+      <p>Designed &amp; built by John Michael S. Pelayo</p>
+      <a href="#home">Back to top <span>↑</span></a>
+    </footer>
+  </body>
+</html>
